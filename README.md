@@ -36,9 +36,3 @@ Ao final, o sistema exibe a seguinte mensagem interpolada:
 
 > "O Herói tem de saldo de **{saldoVitorias}** está no nível de **{nivel}**"
 
-## 💻 Como Executar
-
-1. Certifique-se de ter o [Node.js](https://nodejs.org/) instalado em sua máquina.
-2. Clone este repositório:
-   ```bash
-   git clone [https://github.com/SEU-USUARIO/nome-do-repositorio.git](https://github.com/SEU-USUARIO/nome-do-repositorio.git)
